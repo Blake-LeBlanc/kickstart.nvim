@@ -427,7 +427,7 @@ return {
       winopts = {
         fullscreen = true,
         preview = {
-          hidden = true,
+          hidden = false,
         },
       },
       files = {
