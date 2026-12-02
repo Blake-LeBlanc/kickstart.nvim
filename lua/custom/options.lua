@@ -6,14 +6,17 @@ opt.backspace = { 'indent', 'eol', 'start' }
 opt.backup = true
 opt.breakindent = true
 opt.colorcolumn = '+1'
+-- opt.colorcolumn = 101
 opt.copyindent = true
 opt.cursorline = false
 opt.expandtab = true
 opt.foldmethod = 'marker'
-opt.formatoptions = 'tcrqn1jp'
+-- opt.formatoptions = 'tcrqn1jp'
 -- opt.formatoptions = 'torqnj1p'
 -- NOTE: This was an attempt to have Neovim natively position the cursor inline with the above
 -- bulletpoint, etc. I wasn't quite able to get it to work.
+opt.formatoptions = 'crqn1jp'
+-- NOTE: Trying remove automagic text wrap while typing, but keep it in play for `gq` type operations
 opt.gdefault = true
 -- opt.guicursor = ''
 -- Enable blinking together with different cursor shapes for insert/command mode, and cursor highlighting:

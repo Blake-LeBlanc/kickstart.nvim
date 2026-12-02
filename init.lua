@@ -837,7 +837,7 @@ require('lazy').setup({
         -- python = { "isort", "black" },
 
         python = {
-          'ruff_format', -- changed from 'ruff' to avoid auto deletion of unused imports
+          'ruff_format', -- set to 'ruff' if you want it to auto apply fixes
           stop_after_first = true,
         },
         javascript = {
